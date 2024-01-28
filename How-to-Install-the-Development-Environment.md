@@ -43,3 +43,14 @@ To view the code of an element, right click on it in the UI and click `View Code
 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/6e1c714e-4793-4b99-8c44-d8ebf0feade4)
 
+
+##Rebuilding the solution after editing
+
+After you're ready to try the new tool after your edits, click `Build >> Build Solution` from the menu bar. 
+
+Check the output of the console. There should be 1 succeeded and 0 failed. (Note below I'm not sure if the variable `e` not being used is a bad thing... will monitor)
+
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/e4a652aa-0105-4be8-92cc-325f67c7b944)
+
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/4dd267fe-46e8-4ca0-aa85-e3096400c2d8)
+
