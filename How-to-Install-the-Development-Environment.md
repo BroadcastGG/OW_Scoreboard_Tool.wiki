@@ -1,24 +1,24 @@
 # Developer Install steps - Tool
 
-1) Download latest version of Visual Studio - Community is standard.  
+## 1) Download latest version of Visual Studio - Community is standard.  
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/06b1dbc3-e976-4ac3-a48f-ee8870d329e8)
 
 https://visualstudio.microsoft.com/
 
-2) Configure the editor to your preference and connect with Github. !!! Select .NET framework. 
+## 2) Configure the editor to your preference and connect with Github. !!! Select .NET framework. 
 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/13742d69-d65c-46eb-96fc-51d0c97b1c73)
 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/94d9693c-b1ba-4f45-a9b5-30e5d253ef46)
 
 
-3) Clone Repository https://github.com/BroadcastGG/OW_Scoreboard_Tool.git and select
+## 3) Clone Repository https://github.com/BroadcastGG/OW_Scoreboard_Tool.git and select
 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/8de401b1-65bd-4c03-b42b-e7d7323d5e44)
 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/c99f452c-d3eb-428c-ac35-f610caed63a5)
 
-4) Build the package in VS 
+## 4) Build the package in VS 
 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/3d901d49-454a-4bae-b3ce-5a3488c08241)
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/418f6392-ecc3-4e09-a855-99997ceea89f)
@@ -28,6 +28,6 @@ Solution Explorer > Form1.cs
 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/e3985dbb-e18f-42ba-ae3b-0d147b60e804)
 
-Build >> Build Solution
+## Build >> Build Solution
 
-Build solution will be in the Project Folder bin >> Debug
+## Build solution will be in the Project Folder bin >> Debug
