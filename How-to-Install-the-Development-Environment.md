@@ -31,3 +31,15 @@ Solution Explorer > Form1.cs
 ## Build >> Build Solution
 
 ## Build solution will be in the Project Folder bin >> Debug
+
+#Navigating Visual Studio
+
+##Visual Edit of the Application: Form1.cs
+
+Double ckick on "Form1.cs" and a window like below should come up where you can visually edit the UI.
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/34d59a04-4a02-4318-b4e9-9ff52422fb12)
+
+To view the code of an element, right click on it in the UI and click `View Code`
+
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/6e1c714e-4793-4b99-8c44-d8ebf0feade4)
+
