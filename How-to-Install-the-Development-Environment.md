@@ -28,9 +28,12 @@ Solution Explorer > Form1.cs
 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/e3985dbb-e18f-42ba-ae3b-0d147b60e804)
 
-## Build >> Build Solution
+##Build the solution: 
+Build >> Build Solution from the menu to construct a local version of the tool as a result of the code! To fild the .exe, navigate to the folder where you told Visual Studio to download the repo from. It will be in the `repo folder` > `OW_Scoreboard_Tool` > `OW_Scoreboard_Tool` > `bin` > `Debug` 
 
-## Build solution will be in the Project Folder bin >> Debug
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/29bb38fc-0e1d-45cf-be62-fd3284f9f55d)
+
+
 
 #Navigating Visual Studio
 
@@ -40,6 +43,7 @@ Double ckick on "Form1.cs" and a window like below should come up where you can 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/34d59a04-4a02-4318-b4e9-9ff52422fb12)
 
 To view the code of an element, right click on it in the UI and click `View Code`
+
 
 ![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/6e1c714e-4793-4b99-8c44-d8ebf0feade4)
 
