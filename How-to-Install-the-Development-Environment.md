@@ -7,25 +7,26 @@ https://visualstudio.microsoft.com/
 
 2) Configure the editor to your preference and connect with Github. !!! Select .NET framework. 
 
-!https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2ab12a57-37fc-4d3d-9319-9f997536d675/Untitled.png
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/13742d69-d65c-46eb-96fc-51d0c97b1c73)
 
-!https://s3-us-west-2.amazonaws.com/secure.notion-static.com/88ef51e4-258f-4bf1-8496-b5532979af40/Untitled.png
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/94d9693c-b1ba-4f45-a9b5-30e5d253ef46)
+
 
 3) Clone Repository https://github.com/BroadcastGG/OW_Scoreboard_Tool.git and select
 
-!https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ba1e173e-c53e-4093-aa6f-5cb069a079eb/Untitled.png
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/8de401b1-65bd-4c03-b42b-e7d7323d5e44)
 
-!https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d169b729-387a-495e-b72f-deba1934442c/Untitled.png
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/c99f452c-d3eb-428c-ac35-f610caed63a5)
 
 4) Build the package in VS 
 
-!https://s3-us-west-2.amazonaws.com/secure.notion-static.com/efdd0524-4969-4f7f-9cdb-0f8c89451ffb/Untitled.png
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/3d901d49-454a-4bae-b3ce-5a3488c08241)
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/418f6392-ecc3-4e09-a855-99997ceea89f)
 
-!https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0886f795-6ab9-47c7-91b3-a79d0a2d63ed/Untitled.png
 
 Solution Explorer > Form1.cs
 
-!https://s3-us-west-2.amazonaws.com/secure.notion-static.com/54ed6c83-4044-45c5-b36e-9b493bd6af09/Untitled.png
+![image](https://github.com/BroadcastGG/OW_Scoreboard_Tool/assets/27934886/e3985dbb-e18f-42ba-ae3b-0d147b60e804)
 
 Build >> Build Solution
 
